@@ -13,7 +13,7 @@ library(caret)
 library(tidyr)
 
 # Import the dataset
-data <- read_excel("D:/My_Profile/Msc_UKVI/Westminster/5.Predictive_Analysis_for_Decision_Making/Coursework1_24thFeb/nls80.xlsx")
+data <- read_excel("data/nls80.xlsx")  # run from the repo root
 
 #Question 1: MULTIPLE LINEAR REGRESSION
 #1a) Exploratory Data Analysis
